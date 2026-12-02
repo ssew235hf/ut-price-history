@@ -1,0 +1,11 @@
+{
+  "name": "local-ut-price-history",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "collect": "node collect.mjs"
+  }
+}
